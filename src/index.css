@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&display=swap');
+
+:root {
+  --neon-cyan: #00ffcc;
+  --neon-cyan-dim: rgba(0, 255, 204, 0.2);
+  --neon-cyan-glow: 0 0 10px rgba(0, 255, 204, 0.6), 0 0 20px rgba(0, 255, 204, 0.4), 0 0 30px rgba(0, 255, 204, 0.2);
+  --bg-dark: #020508;
+  --panel-bg: rgba(2, 5, 8, 0.6);
+  --panel-border: 1px solid var(--neon-cyan-dim);
+}
+
+* {
+  box-sizing: border-box;
+  user-select: none; /* Prevent blue highlighting */
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  background-color: var(--bg-dark);
+  font-family: 'Rajdhani', sans-serif;
+  color: var(--neon-cyan);
+  
+  /* Hexagon and Grid background pattern */
+  background-image: 
+    linear-gradient(rgba(0, 255, 204, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 255, 204, 0.03) 1px, transparent 1px);
+  background-size: 100px 100px;
+  background-position: center center;
+}
+
+#root {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+/* Sci-Fi Panel Utility Classes */
+.sci-fi-panel {
+  background: var(--panel-bg);
+  border: var(--panel-border);
+  box-shadow: 0 0 15px rgba(0, 255, 204, 0.1) inset;
+  backdrop-filter: blur(8px);
+  padding: 15px;
+  border-radius: 8px; /* Slightly rounded corners like the picture */
+}
+
+.glow-text {
+  text-shadow: var(--neon-cyan-glow);
+}
+
+.glow-box {
+  box-shadow: var(--neon-cyan-glow);
+}
+
+#root {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+/* Sci-Fi Panel Utility Classes */
+.sci-fi-panel {
+  background: var(--panel-bg);
+  border: var(--panel-border);
+  box-shadow: 0 0 15px rgba(0, 243, 255, 0.1) inset;
+  backdrop-filter: blur(4px);
+  /* Optional: Clipped corners for classic sci-fi look */
+  clip-path: polygon(10px 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%, 0 10px);
+  padding: 15px;
+}
+
+.glow-text {
+  text-shadow: var(--neon-cyan-glow);
+}
+
+.glow-box {
+  box-shadow: var(--neon-cyan-glow);
+}
